@@ -1,0 +1,8 @@
+{
+  "name": "Remix PackCheck AI",
+  "description": "Automated Legal Metrology (Packaged Commodities) Rules, 2011 Compliance \u0026 Inspection System for India",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
